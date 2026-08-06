@@ -1,4 +1,4 @@
-# Olá, eu sou Rodolfo Guimarães 👋
+# Olá, eu sou Rodolfo Guimarães Gomes 👋
 
 Programador, mentor e criador de conteúdo na [DevMedia](https://www.devmedia.com.br), 
 plataforma de educação para desenvolvedores.

@@ -10,7 +10,7 @@ orientação para o mercado de trabalho.
 ## O que você vai encontrar por aqui
 
 - Projetos de referência usados em cursos da DevMedia
-- Exemplos práticos de HTML, CSS, PHP e muito mais
+- Exemplos práticos de HTML, CSS, JavaScript, Node.js e muito mais
 - Repositórios de apoio ao aprendizado de Git e GitHub
 
 ## Tecnologias
